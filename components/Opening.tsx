@@ -18,7 +18,7 @@ export default function Opening() {
 
   return (
     <section id="track" ref={track}>
-      <noscript><style>{'#track{height:auto!important}#stage canvas,#play{display:none!important}#herofilm,#hero{opacity:1!important;visibility:visible!important}'}</style></noscript>
+      <noscript><style>{'#track{height:auto!important}#stage canvas{display:none!important}#herofilm,#hero{opacity:1!important;visibility:visible!important}'}</style></noscript>
       <div id="stage">
         <video id="herofilm" muted loop playsInline preload="auto" poster={film.cover} src={film.preview} aria-hidden="true" tabIndex={-1} />
         <canvas id="c" role="img" aria-label="A four-point star folds into the Aura+ logo" />
@@ -29,7 +29,6 @@ export default function Opening() {
           <p>Aura+ is a {site.tagline.toLowerCase().replace('jaffna', 'Jaffna')}.</p>
           <a className="btn" href="#work" onClick={(e) => { e.preventDefault(); dispatchEvent(new Event('aura:play-film')); }}>Watch the film</a>
         </div>
-        <button id="play" type="button" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z" /></svg></button>
       </div>
     </section>
   );
